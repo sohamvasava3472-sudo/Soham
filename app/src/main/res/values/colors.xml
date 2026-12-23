@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="obsidian_bg">#FF0A0812</color>
+    <color name="obsidian_surface">#FF130F1F</color>
+    <color name="aaiyra_rose">#FFFF5E8A</color>
+    <color name="aaiyra_amber">#FFFFB86C</color>
+    <color name="aaiyra_violet">#FF9B6BFF</color>
+    <color name="aaiyra_cyan">#FF4CE8FF</color>
+    <color name="launcher_bg">#FF0D0916</color>
+</resources>

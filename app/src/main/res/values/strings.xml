@@ -1,0 +1,102 @@
+<resources>
+    <string name="app_name">Aaiyra</string>
+    <string name="brand_wordmark">AAIYRA</string>
+    <string name="brand_tagline">Voice Assistant</string>
+
+    <!-- Voice Status Labels -->
+    <string name="status_idle">Tap to talk</string>
+    <string name="status_wake_listening">Say “Aaiyra”</string>
+    <string name="status_connecting">Waking up…</string>
+    <string name="status_listening">I’m listening</string>
+    <string name="status_speaking">Speaking</string>
+    <string name="status_interrupted">Go on…</string>
+    <string name="status_thinking">Thinking…</string>
+    <string name="status_executing">On it</string>
+    <string name="status_permission_needed">Mic access needed</string>
+    <string name="status_error">Connection hiccup</string>
+
+    <!-- Subtle Ambient Hints -->
+    <string name="hint_idle">Wake-word off · Tap the orb</string>
+    <string name="hint_wake_listening">Always listening in background</string>
+    <string name="hint_connecting">Opening Gemini Live stream</string>
+    <string name="hint_listening">Speak freely — interrupt anytime</string>
+    <string name="hint_speaking">Tap or speak to interrupt</string>
+    <string name="hint_error_retry">Tap the orb to reconnect</string>
+
+    <!-- Content Descriptions -->
+    <string name="cd_voice_orb_idle">Start live voice session with Aaiyra</string>
+    <string name="cd_voice_orb_active">Stop or interrupt Aaiyra</string>
+    <string name="cd_background_service_toggle">Toggle background wake-word service</string>
+    <string name="cd_open_settings">Open voice guardrails and permissions</string>
+    <string name="cd_close_sheet">Close panel</string>
+    <string name="cd_mute_toggle">Toggle microphone mute</string>
+    <string name="cd_ambient_aura">Ambient glowing background</string>
+    <string name="cd_aaiyra_emblem">Aaiyra voice emblem</string>
+
+    <!-- Notification Channel & Service -->
+    <string name="notif_channel_id">aaiyra_voice_channel</string>
+    <string name="notif_channel_name">Aaiyra Voice Guard</string>
+    <string name="notif_channel_desc">Keeps Aaiyra listening in the background for her wake word and live voice sessions.</string>
+    <string name="notif_title_listening">Aaiyra is listening for her name</string>
+    <string name="notif_text_listening">Say “Aaiyra” anytime to wake her up.</string>
+    <string name="notif_title_live">Aaiyra is live</string>
+    <string name="notif_text_live">Bi-directional voice session active.</string>
+    <string name="notif_action_wake">Wake Now</string>
+    <string name="notif_action_stop">Sleep</string>
+
+    <!-- Settings / Guardrails Sheet -->
+    <string name="sheet_title">Voice &amp; Guardrails</string>
+    <string name="sheet_subtitle">Purely voice-driven · Zero chat</string>
+    <string name="section_persona_voice">Voice Tone</string>
+    <string name="voice_aoede">Aoede</string>
+    <string name="voice_aoede_desc">Breezy &amp; flirty</string>
+    <string name="voice_leda">Leda</string>
+    <string name="voice_leda_desc">Playful &amp; bright</string>
+    <string name="voice_kore">Kore</string>
+    <string name="voice_kore_desc">Bold &amp; confident</string>
+
+    <string name="section_wake_word">Background Wake Word</string>
+    <string name="wake_word_toggle_label">Listen for “Aaiyra”</string>
+    <string name="wake_word_toggle_sub">Runs in a low-power foreground service</string>
+    <string name="wake_sensitivity_label">Wake Sensitivity</string>
+    <string name="battery_opt_title">Unrestricted Background</string>
+    <string name="battery_opt_sub">Prevent battery saver from pausing Aaiyra</string>
+    <string name="battery_opt_granted">Unrestricted</string>
+    <string name="battery_opt_action">Allow</string>
+
+    <string name="section_permissions">Runtime Permissions</string>
+    <string name="perm_mic_title">Microphone</string>
+    <string name="perm_mic_sub">Wake-word detection &amp; live audio</string>
+    <string name="perm_contacts_title">Contacts</string>
+    <string name="perm_contacts_sub">Find names for calls &amp; WhatsApp</string>
+    <string name="perm_phone_title">Phone Calls</string>
+    <string name="perm_phone_sub">Place calls directly by voice</string>
+    <string name="perm_notif_title">Notifications</string>
+    <string name="perm_notif_sub">Persistent background guard status</string>
+    <string name="perm_granted">Active</string>
+    <string name="perm_grant_action">Grant</string>
+    <string name="grant_all_permissions">Grant All Needed Permissions</string>
+
+    <string name="section_device_tools">Voice Device Tools</string>
+    <string name="tool_open_app">Open Apps</string>
+    <string name="tool_open_app_sub">YouTube, Instagram, Calculator &amp; more</string>
+    <string name="tool_call_contact">Call Contacts</string>
+    <string name="tool_call_contact_sub">Direct voice calling via Contacts</string>
+    <string name="tool_whatsapp">WhatsApp</string>
+    <string name="tool_whatsapp_sub">Pre-filled messages by contact name</string>
+    <string name="tool_gmail">Gmail</string>
+    <string name="tool_gmail_sub">Draft &amp; launch emails hands-free</string>
+
+    <string name="badge_ready">Ready</string>
+    <string name="badge_needs_perm">Needs Perm</string>
+    <string name="status_pill_bg_on">BG ON</string>
+    <string name="status_pill_bg_off">BG OFF</string>
+    <string name="chip_live">LIVE</string>
+    <string name="chip_standby">STANDBY</string>
+    <string name="chip_muted">MUTED</string>
+    <string name="chip_off">IDLE</string>
+    <string name="action_allow_mic">Enable Mic</string>
+    <string name="action_retry">Reconnect</string>
+    <string name="action_wake">Wake</string>
+    <string name="action_sleep">Sleep</string>
+</resources>

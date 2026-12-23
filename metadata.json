@@ -1,0 +1,6 @@
+{
+  "name": "Aaiyra",
+  "description": "Real-time, background-running voice assistant with wake-word activation, expressive persona, and native Android device controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
